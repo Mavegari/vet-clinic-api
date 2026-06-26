@@ -1,0 +1,18 @@
+# Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Spring Boot
+*.jar
+*.war
+
+# Logs
+*.log
+
+# Variables de entorno sensibles
+application-prod.properties
