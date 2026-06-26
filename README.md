@@ -50,7 +50,7 @@ Appointment (N) ──── (1) Vet
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/TU_USUARIO/vet-clinic-api.git
+git clone https://github.com/mavegari/vet-clinic-api.git
 cd vet-clinic-api
 
 # Arrancar en perfil de desarrollo (H2 en memoria)
